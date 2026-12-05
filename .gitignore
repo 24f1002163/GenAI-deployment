@@ -1,0 +1,35 @@
+# Model weights and downloaded artifacts
+weights/
+artifacts/
+
+# Local testing data and outputs
+test_images/
+test_outputs/
+
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Model checkpoint files
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+
+# W&B local files
+wandb/
+
+# Credentials
+.env
+.env.*
+.netrc
+
+# VS Code settings
+.vscode/
+
+# macOS files
+.DS_Store
